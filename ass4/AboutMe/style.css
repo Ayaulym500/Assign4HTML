@@ -1,0 +1,54 @@
+body {
+     background-color:#F2E2C9;
+}
+h1{
+    font-family: Arial; 
+    font-weight: bolder;
+    color: #325094;
+}
+h2{
+    font-weight: lighter;
+}
+
+h2{
+    color:#A63737;
+}
+.Part2{
+    color: #CCA03F;
+}
+#Click{
+    color:darkblue ;
+    width:150px;
+    font-weight: bold;
+    
+}
+.highlight{
+    color: #a27a52;
+    font-style: italic;
+}
+
+
+.header{
+    background-color: #E3CDBF;
+    padding: 10px;
+}
+.Main content{
+    background-color: #dac0b1;
+    padding: 10px;
+}
+.footer{
+    background-color: #d3bdaf;
+    padding: 50px;
+}
+
+.box {
+  color: #325094;
+  padding: 20px;
+  border: 2px solid rgb(9, 9, 9); 
+  margin: 20px;
+}
+
+
+.navbar {
+  background-color:#4e6aab !important; 
+}

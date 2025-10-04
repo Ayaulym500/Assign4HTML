@@ -1,0 +1,135 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+
+
+}
+
+/* for box*/
+.box {
+  background-color: #cfcfeb;
+  border: 1px solid #333;
+  padding: 20px;
+  margin-bottom: 10px;
+  text-align: center;
+  font-size: 1.1rem;
+  flex: 1 1 100%;
+} 
+
+.box:hover{
+   transform: scale(1.1);
+}
+
+@media (min-width: 600px) and (max-width: 1023px) {
+  .box {
+    flex: 1 1 45%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .box {
+    flex: 1 1 30%;
+  }
+}
+
+
+
+.my-jobs-title {
+  display: block;
+  margin-top: 50px;   
+  margin-bottom: 30px; 
+}
+
+
+
+/* For texts*/
+h1,h5 {
+      font-size: 1.2rem; /* phone */
+    }
+
+    p {
+      font-size: 0.85rem; 
+    }
+ 
+ 
+    /* Tablet*/
+    @media (min-width: 600px) {
+      h1,h5 {
+        font-size: 1.5rem; 
+      }
+
+      p {
+        font-size: 1rem;
+      }
+    }
+      /* Desktop */
+    @media (min-width: 1024px) {
+      h1,h5 {
+        font-size: 1.8rem; 
+      }
+
+      p {
+        font-size: 1.1rem;
+      }
+    }
+
+
+main {
+  flex: 1; 
+}
+
+
+.navbar {
+  background-color: #004080 !important; 
+}
+
+.footer {
+  background-color: #004080  !important;   
+  color: white;                       
+  padding: 20px 0;
+}
+
+/* Cards */
+ .card {
+  min-height: 150px;
+ }
+
+ .card:hover{
+   transform: scale(1.1);
+ }
+
+ @media (max-width: 576px) {
+  .card {
+    font-size: 0.85rem; 
+    min-height: 140px;
+  }
+}
+
+/* tablet */
+@media (min-width: 577px) and (max-width: 992px) {
+  .card {
+    font-size: 1rem;  
+    min-height: 160px;
+  }
+  .card-title {
+    font-size: 1.1rem;
+  }
+}
+
+
+/* Desktop*/
+@media (min-width: 993px) {
+  .card {
+    font-size: 1.1rem; 
+    min-height: 180px;
+  }
+  .card-title {
+    font-size: 1.25rem;
+  }
+}
+
+
+
